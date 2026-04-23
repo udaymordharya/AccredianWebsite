@@ -71,7 +71,7 @@ Honestly, debugging these taught me more than the UI part.
 
 ## 🤖 Where I Used AI (and where I didn’t)
 
-I did use tools like ChatGPT, Antigravity and Copilot for:
+I did use tools like ChatGPT, v0 by Versel, and Copilot for:
 
 * structuring components
 * debugging errors
